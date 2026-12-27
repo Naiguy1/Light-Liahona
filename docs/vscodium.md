@@ -14,7 +14,7 @@ Install [Arduino CLI](https://docs.arduino.cc/arduino-cli/installation/) and mak
 ```sh
 arduino-cli version
 arduino-cli core update-index
-arduino-cli core install arduino:avr@1.8.6
+arduino-cli core install arduino:avr@1.8.8
 arduino-cli board list
 ```
 

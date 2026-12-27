@@ -14,7 +14,7 @@ This builds, uploads and opens the serial monitor at 115200 baud. It uses `bin/a
 
 In VSCodium the same action is **Ctrl+Shift+B**, or **Tasks: Run Task → Liahona: Upload and monitor**.
 
-One-time setup, if needed: [Arduino CLI](https://docs.arduino.cc/arduino-cli/installation/), then `./bin/arduino-cli core update-index` and `./bin/arduino-cli core install arduino:avr@1.8.6`. No extra libraries are needed; EEPROM is included with the AVR core.
+One-time setup, if needed: [Arduino CLI](https://docs.arduino.cc/arduino-cli/installation/), then `./bin/arduino-cli core update-index` and `./bin/arduino-cli core install arduino:avr@1.8.8`. No extra libraries are needed; EEPROM is included with the AVR core.
 
 ## Use it
 
